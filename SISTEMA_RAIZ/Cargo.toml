@@ -1,0 +1,11 @@
+[package]
+name = "diablo_core"
+version = "1.1.0"
+edition = "2021"
+
+[dependencies]
+scrap = "0.5"
+image = "0.24"
+enigo = "0.1.1"
+cpal = "0.15"
+vosk = "0.3"
